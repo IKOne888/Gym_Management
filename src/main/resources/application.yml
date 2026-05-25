@@ -1,0 +1,19 @@
+spring :
+  datasource:
+    url: jdbc:mysql://localhost:3306/gym_management?useSSL=false&serverTimezone=UTC
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+mybatis:
+  mapper-locations: classpath*:com/gym/mapper/*.xml
+  conﬁguration:
+    map-underscore-to-camel-case: true
+  type-aliases-package: com.gym.entity
+
+  #deepseek的api的调用
+
+deepseek:
+  api: "your-deepseek-api-key"
+  kul: "https://api.deepseek.com/v1/chat/completions"
+  model: "deepseek-chat"
